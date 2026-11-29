@@ -56,8 +56,7 @@
         <dependency>
             <groupId>io.cucumber</groupId>
             <artifactId>gherkin-utils</artifactId>
-            <!-- TODO: Update version -->
-            <version>[12.0.3-SNAPSHOT,13.0.0)</version>
+            <version>[13.0.0,14.0.0)</version>
         </dependency>
         <dependency>
             <groupId>org.jspecify</groupId>

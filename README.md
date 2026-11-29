@@ -150,6 +150,17 @@ A value is number like it if matches the regex:
 [-+]?(?:\d+(?:[,.]\d+)*(?:[,.]\d+)?|[,.]\d+)(?:E[-+]?\d+)?`
 ```
 
+## Configuration options
+
+The Gherkin formatter is somewhat opinionated (read: We didn't add many
+configuration options and think the defaults are mostly fine). At present these
+items can be configured:
+
+* Indentation character(s).
+* Margins around elements
+* Tag layout and order
+* Pattern for right aligned table values.
+
 ## Limitations
 
 ### Comments after tags

@@ -16,7 +16,7 @@ import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_INDENTATION;
 import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_MARGINS;
 import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_TABLE_RIGHT_ALIGNED_VALUES_PATTERN;
 import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_TAG_ORDER;
-import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_TAG_STYLE;
+import static io.cucumber.gherkin.formatter.Configuration.DEFAULT_TAG_LAYOUT;
 import static java.nio.charset.StandardCharsets.UTF_8;
 import static java.util.Objects.requireNonNull;
 
@@ -59,7 +59,7 @@ public final class GherkinDocumentFormatter {
         private final Map<Element, Margin> margins = new EnumMap<>(DEFAULT_MARGINS);
         private String indentation = DEFAULT_INDENTATION;
         private @Nullable Pattern tableRightAlignedValuesPattern = DEFAULT_TABLE_RIGHT_ALIGNED_VALUES_PATTERN;
-        private TagLayout tagLayout = DEFAULT_TAG_STYLE;
+        private TagLayout tagLayout = DEFAULT_TAG_LAYOUT;
         private TagOrder tagOrder = DEFAULT_TAG_ORDER;
 
         private Builder() {
@@ -104,7 +104,7 @@ public final class GherkinDocumentFormatter {
         /**
          * Configure the layout of the tags in a Gherkin Document.
          */
-        public Builder tagStyle(TagLayout tagLayout) {
+        public Builder tagLayout(TagLayout tagLayout) {
             requireNonNull(tagLayout);
             this.tagLayout = tagLayout;
             return this;

@@ -36,11 +36,11 @@ class GherkinDocumentFormatterAcceptanceTest {
             pretties.put("both-margins", setMargins(GherkinDocumentFormatter.builder(), Margin.BOTH).build());
             pretties.put("swap-alignment", GherkinDocumentFormatter.builder().tableRightAlignedValuesPattern(Pattern.compile("[a-z]+")).build());
             pretties.put("no-alignment", GherkinDocumentFormatter.builder().tableRightAlignedValuesPattern(null).build());
-            pretties.put("tags-one-line", GherkinDocumentFormatter.builder().tagStyle(TagLayout.ONE_LINE).build());
-            pretties.put("tags-one-per-line", GherkinDocumentFormatter.builder().tagStyle(TagLayout.ONE_PER_LINE).build());
+            pretties.put("tags-one-line", GherkinDocumentFormatter.builder().tagLayout(TagLayout.ONE_LINE).build());
+            pretties.put("tags-one-per-line", GherkinDocumentFormatter.builder().tagLayout(TagLayout.ONE_PER_LINE).build());
             pretties.put("tags-sorted", GherkinDocumentFormatter.builder().tagOrder(TagOrder.SORTED).build());
-            pretties.put("tags-sorted-one-line", GherkinDocumentFormatter.builder().tagOrder(TagOrder.SORTED).tagStyle(TagLayout.ONE_LINE).build());
-            pretties.put("tags-sorted-one-per-line", GherkinDocumentFormatter.builder().tagOrder(TagOrder.SORTED).tagStyle(TagLayout.ONE_PER_LINE).build());
+            pretties.put("tags-sorted-one-line", GherkinDocumentFormatter.builder().tagOrder(TagOrder.SORTED).tagLayout(TagLayout.ONE_LINE).build());
+            pretties.put("tags-sorted-one-per-line", GherkinDocumentFormatter.builder().tagOrder(TagOrder.SORTED).tagLayout(TagLayout.ONE_PER_LINE).build());
 
             var paths = List.of(
                     Path.of("../testdata/compatibility-kit/src/minimal.feature"),

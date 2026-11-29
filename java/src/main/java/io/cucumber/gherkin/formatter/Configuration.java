@@ -40,7 +40,7 @@ record Configuration(
                     // Exponent
                     "(?:E[-+]?\\d+)?");
 
-    static final TagLayout DEFAULT_TAG_STYLE = TagLayout.AS_IS;
+    static final TagLayout DEFAULT_TAG_LAYOUT = TagLayout.AS_IS;
     static final TagOrder DEFAULT_TAG_ORDER = TagOrder.USER_DEFINED_ORDER;
 
 }

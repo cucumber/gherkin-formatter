@@ -23,7 +23,12 @@ parser.parse(Path.of("path/to/example.feature"))
         .flatMap(Optional::stream)
         .findFirst()
         .ifPresent(gherkinDocument -> {
-            var formatter = GherkinDocumentFormatter.builder().build();
+            var formatter = GherkinDocumentFormatter
+                    .builder()
+                    // Set configuration options
+                    .tagLayout(ONE_PER_LINE)
+                    .tagOrder(SORTED)
+                    .build();
             var formattedDocument = formatter.format(gherkinDocument)
             // Use formattedDocument for something 
         });

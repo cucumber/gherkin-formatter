@@ -16,7 +16,7 @@
     <url>https://github.com/cucumber/gherkin-formatter</url>
 
     <properties>
-        <osgi.bundle-symbolic-name>formatter</osgi.bundle-symbolic-name>
+        <osgi.bundle-symbolic-name>io.cucumber.gherkin.formatter</osgi.bundle-symbolic-name>
         <project.build.outputTimestamp>1794749955</project.build.outputTimestamp>
     </properties>
 

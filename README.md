@@ -150,6 +150,13 @@ A value is number like it if matches the regex:
 [-+]?(?:\d+(?:[,.]\d+)*(?:[,.]\d+)?|[,.]\d+)(?:E[-+]?\d+)?`
 ```
 
+## Limitations
+
+### Comments after tags
+
+Gherkin discards comments after tag lines ([cucumber/gherkin#32](https://github.com/cucumber/gherkin/issues/43)).
+Consequently, the Gherkin Document formatter can't render them.
+
 ## Usage and installation
 
 * [Java](./java/README.md)

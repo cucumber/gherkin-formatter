@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>gherkin-formatter</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
     <packaging>jar</packaging>
     <name>Gherkin Formatter</name>
     <description>Formatter for Gherkin documents</description>
@@ -17,14 +17,14 @@
 
     <properties>
         <osgi.bundle-symbolic-name>io.cucumber.gherkin.formatter</osgi.bundle-symbolic-name>
-        <project.build.outputTimestamp>1794749955</project.build.outputTimestamp>
+        <project.build.outputTimestamp>1795996864</project.build.outputTimestamp>
     </properties>
 
     <scm>
         <connection>scm:git:https://github.com/cucumber/gherkin-formatter.git</connection>
         <developerConnection>scm:git:git@github.com:cucumber/gherkin-formatter.git</developerConnection>
         <url>https://github.com/cucumber/gherkin-formatter.git</url>
-        <tag>HEAD</tag>
+        <tag>v0.1.0</tag>
     </scm>
 
     <dependencyManagement>

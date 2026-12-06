@@ -67,7 +67,7 @@
         <dependency>
             <groupId>io.cucumber</groupId>
             <artifactId>gherkin</artifactId>
-            <version>43.0.0</version>
+            <version>43.1.0</version>
             <scope>test</scope>
             <exclusions>
                 <!-- Don't let Gherkin downgrade messages -->

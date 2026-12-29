@@ -1,6 +1,6 @@
 {
-  "node-option": ["import=tsx", "require=source-map-support/register"],
-  "extension": ["ts", "tsx"],
+  "node-option": ["import=tsx"],
+  "extension": ["ts"],
   "recursive": true,
   "timeout": 10000
 }

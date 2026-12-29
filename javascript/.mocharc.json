@@ -1,0 +1,6 @@
+{
+  "node-option": ["import=tsx"],
+  "extension": ["ts"],
+  "recursive": true,
+  "timeout": 10000
+}
